@@ -45,6 +45,7 @@ GENERATED_OUTPUTS = [
     'index.html',
     'data/data_description.csv',
     'data/data_for_download.csv.gz',
+    'data/Global_Power_Emission.csv',
     'data/data_for_scatter_plot.csv',
     'data/iea_compare_metadata.json',
     'static_site',
